@@ -15,3 +15,18 @@ Day 01 -
   Here's the preview-
  <img width="944" height="453" alt="image" src="https://github.com/user-attachments/assets/9dc54cf8-12cc-4cff-a430-8b676211a53f" />
 
+> Then I create a directory/folder by running this command -> **mkdir My_First_Project**
+
+> I enter into the folder/directory by running this command -> **cd My_First_Project**
+
+> Checking the path where i am -> **pwd**
+
+> I create a Readme.md file in the directory by runningd this command -> **touch Readme.md**
+
+> To edit the file i use nano editor. So i run this command -> **nano Readme.md**
+
+> then i write somthing on it and save by pressing **ctrl+o** and exit by pressing **ctrl+x**
+
+> I create a wrong file in the directory so i use this command to remove the file -> **rm My_first_projef**
+
+**Thats how i finished my first day of learning linux system.**
